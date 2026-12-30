@@ -1,0 +1,148 @@
+[
+  {
+    "atualizado_em": "2026-12-30",
+    "banca": "FSADU (Fundação Sousândrade de Apoio ao Desenvolvimento da UFMA)",
+    "cargo": "Guarda Municipal",
+    "data_prova": "2027-04-04",
+    "data_publicacao": "2026-12-28",
+    "edital_numero": "001/2026",
+    "escolaridade": "ensino médio",
+    "esfera": "municipal",
+    "fontes": [
+      {
+        "acessado_em": "2026-12-30",
+        "titulo": "Prefeitura de Imperatriz — lançamento do edital da Guarda Municipal (30 vagas imediatas + 50 CR, FSADU, prova 04/04/2027)",
+        "url": "http://imperatriz.ma.gov.br/noticias/prefeitura-de-imperatriz-lanca-edital-de-concurso-para-a-guarda-municipal-com-30-vagas-imediatas.html"
+      },
+      {
+        "acessado_em": "2026-12-30",
+        "titulo": "FSADU Concursos — central de concursos (inscrição indicada pela Prefeitura)",
+        "url": "https://www.fsaduconcursos.org.br/c/central/"
+      }
+    ],
+    "id": "gmi-imperatriz-2026-guarda-municipal",
+    "inscricoes": {
+      "fim": "2027-03-08",
+      "inicio": "2027-01-18"
+    },
+    "link_oficial": "https://www.fsaduconcursos.org.br/c/central/",
+    "municipio": "Imperatriz",
+    "notas": "salario_brl é a remuneração-base (R$ 2.833,21, jornada de até 42h/semana); adicional de risco de morte de 100% citado nas fontes não está somado aqui — confira o edital. Inscrições das 10h de 18/01/2027 às 17h de 08/03/2027 (horário do Maranhão), taxa R$ 110,00. Distribuição das vagas por cargo/sexo e requisitos completos: somente no edital oficial na FSADU.",
+    "orgao": "Prefeitura Municipal de Imperatriz — Guarda Municipal de Imperatriz",
+    "orgao_sigla": "GMI",
+    "requisitos_resumo": null,
+    "salario_brl": 2833.21,
+    "status": "edital_publicado",
+    "taxa_inscricao_brl": 110.0,
+    "uf": "MA",
+    "vagas_cadastro_reserva": 50,
+    "vagas_imediatas": 30
+  },
+  {
+    "atualizado_em": "2026-12-30",
+    "banca": "Cebraspe",
+    "cargo": "Oficial Investigador de Polícia Civil",
+    "data_prova": "2027-04-25",
+    "data_publicacao": "2026-12-17",
+    "edital_numero": "1/2026",
+    "escolaridade": "nível superior (qualquer área)",
+    "esfera": "estadual",
+    "fontes": [
+      {
+        "acessado_em": "2026-12-30",
+        "titulo": "Cebraspe — concursos novos (PC TO 26 OFICIAL: 323 vagas, até R$ 7.917,97)",
+        "url": "https://www.cebraspe.org.br/concursos/novos"
+      },
+      {
+        "acessado_em": "2026-12-30",
+        "titulo": "Cebraspe — página oficial do concurso PC-TO Oficial Investigador (pc_to_26_oficial)",
+        "url": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial"
+      }
+    ],
+    "id": "pc-to-2026-oficial-investigador",
+    "inscricoes": {
+      "fim": "2027-02-01",
+      "inicio": "2027-01-11"
+    },
+    "link_oficial": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+    "municipio": null,
+    "notas": "Edital nº 1 – PCTO – Oficial Investigador, de 17/12/2026. 323 vagas imediatas, sem cadastro de reserva segundo as fontes consultadas (por isso vagas_cadastro_reserva=0). Inscrições das 10h de 11/01/2027 às 18h de 01/02/2027 (horário de Brasília), taxa R$ 220,00. Provas objetiva e discursiva previstas para 25/04/2027 em Araguaína, Gurupi e Palmas (TO); datas previstas podem mudar por retificação — confira o Cebraspe.",
+    "orgao": "Polícia Civil do Estado do Tocantins",
+    "orgao_sigla": "PC-TO",
+    "requisitos_resumo": "Graduação em qualquer área e CNH categoria B (resumo; o edital oficial prevalece).",
+    "salario_brl": 7917.97,
+    "status": "edital_publicado",
+    "taxa_inscricao_brl": 220.0,
+    "uf": "TO",
+    "vagas_cadastro_reserva": 0,
+    "vagas_imediatas": 323
+  },
+  {
+    "atualizado_em": "2026-12-30",
+    "banca": null,
+    "cargo": null,
+    "data_prova": null,
+    "data_publicacao": null,
+    "edital_numero": null,
+    "escolaridade": null,
+    "esfera": "federal",
+    "fontes": [
+      {
+        "acessado_em": "2026-12-30",
+        "titulo": "Polícia Federal (gov.br) — página oficial de concursos",
+        "url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos"
+      }
+    ],
+    "id": "pf-sem-edital-2026",
+    "inscricoes": {
+      "fim": null,
+      "inicio": null
+    },
+    "link_oficial": "https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos",
+    "municipio": null,
+    "notas": "Até 30/12/2026 não foi localizado edital novo nem autorização de novo concurso PF nas fontes consultadas; por isso banca, vagas, salário, inscrições e prova são null (não inventar). O concurso policial de 2025 foi homologado em setembro de 2026 e a página oficial acima é onde um edital novo apareceria. Pedido de vagas, criação de cargos ou convocação de excedentes não é edital.",
+    "orgao": "Polícia Federal",
+    "orgao_sigla": "PF",
+    "requisitos_resumo": null,
+    "salario_brl": null,
+    "status": "sem_edital",
+    "taxa_inscricao_brl": null,
+    "uf": null,
+    "vagas_cadastro_reserva": null,
+    "vagas_imediatas": null
+  },
+  {
+    "atualizado_em": "2026-12-30",
+    "banca": null,
+    "cargo": null,
+    "data_prova": null,
+    "data_publicacao": null,
+    "edital_numero": null,
+    "escolaridade": null,
+    "esfera": "federal",
+    "fontes": [
+      {
+        "acessado_em": "2026-12-30",
+        "titulo": "Polícia Rodoviária Federal (gov.br) — concursos e seleções (página oficial)",
+        "url": "https://www.gov.br/prf/pt-br/acesso-a-informacao/servidores/concursos-e-selecoes"
+      }
+    ],
+    "id": "prf-sem-edital-2026",
+    "inscricoes": {
+      "fim": null,
+      "inicio": null
+    },
+    "link_oficial": "https://www.gov.br/prf/pt-br/acesso-a-informacao/servidores/concursos-e-selecoes",
+    "municipio": null,
+    "notas": "Até 30/12/2026 não foi localizado edital nem autorização de novo concurso PRF nas fontes consultadas; por isso banca, vagas, salário, inscrições e prova são null (não inventar). Números de vagas apenas solicitadas/pedidas em análise não são vagas de edital e não entram em vagas_imediatas. A página oficial acima é onde um edital novo apareceria; desconfie de site de inscrição fora de gov.br/prf ou da banca oficial.",
+    "orgao": "Polícia Rodoviária Federal",
+    "orgao_sigla": "PRF",
+    "requisitos_resumo": null,
+    "salario_brl": null,
+    "status": "sem_edital",
+    "taxa_inscricao_brl": null,
+    "uf": null,
+    "vagas_cadastro_reserva": null,
+    "vagas_imediatas": null
+  }
+]

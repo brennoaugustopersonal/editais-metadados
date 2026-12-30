@@ -1,0 +1,232 @@
+{
+  "$id": "https://example.invalid/editais-metadados/edital.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Somente metadados factuais com link oficial. Não contém questões, provas, gabaritos nem texto republicado de edital.",
+  "properties": {
+    "atualizado_em": {
+      "format": "date",
+      "type": "string"
+    },
+    "banca": {
+      "description": "Banca organizadora. Null se não definida/não há edital.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cargo": {
+      "description": "Null apenas quando ainda não há edital/cargo definido.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "data_prova": {
+      "description": "Data da prova objetiva (ou primeira prova), se definida.",
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "data_publicacao": {
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "edital_numero": {
+      "examples": [
+        "001/2026",
+        "1/2026"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "escolaridade": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "esfera": {
+      "enum": [
+        "federal",
+        "estadual",
+        "municipal",
+        "distrital",
+        null
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fontes": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "acessado_em": {
+            "format": "date",
+            "type": "string"
+          },
+          "titulo": {
+            "minLength": 3,
+            "type": "string"
+          },
+          "url": {
+            "format": "uri",
+            "pattern": "^https?://",
+            "type": "string"
+          }
+        },
+        "required": [
+          "titulo",
+          "url",
+          "acessado_em"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "id": {
+      "description": "Identificador estável em kebab-case, ex.: pc-to-2026-oficial-investigador.",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "type": "string"
+    },
+    "inscricoes": {
+      "additionalProperties": false,
+      "properties": {
+        "fim": {
+          "format": "date",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "inicio": {
+          "format": "date",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "inicio",
+        "fim"
+      ],
+      "type": "object"
+    },
+    "link_oficial": {
+      "description": "Página oficial do órgão ou da banca. Blog/curso/notícia não serve como link oficial.",
+      "format": "uri",
+      "pattern": "^https?://",
+      "type": "string"
+    },
+    "municipio": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notas": {
+      "description": "Incertezas, o que o salário inclui/não inclui e por que algum campo é null. Campo incerto = null + nota, nunca chute.",
+      "type": "string"
+    },
+    "orgao": {
+      "minLength": 2,
+      "type": "string"
+    },
+    "orgao_sigla": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "requisitos_resumo": {
+      "description": "Resumo curto e factual; o edital oficial prevalece.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "salario_brl": {
+      "description": "Remuneração/subsídio/vencimento-base inicial em BRL, como consta na fonte. Adicionais vão em notas.",
+      "minimum": 0,
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "sem_edital",
+        "aguardando_autorizacao",
+        "autorizado",
+        "edital_publicado",
+        "inscricoes_abertas",
+        "inscricoes_encerradas",
+        "prova_realizada",
+        "homologado",
+        "suspenso",
+        "cancelado"
+      ],
+      "type": "string"
+    },
+    "taxa_inscricao_brl": {
+      "minimum": 0,
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "uf": {
+      "pattern": "^[A-Z]{2}$",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "vagas_cadastro_reserva": {
+      "minimum": 0,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "vagas_imediatas": {
+      "minimum": 0,
+      "type": [
+        "integer",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "orgao",
+    "cargo",
+    "banca",
+    "edital_numero",
+    "data_publicacao",
+    "vagas_imediatas",
+    "vagas_cadastro_reserva",
+    "salario_brl",
+    "taxa_inscricao_brl",
+    "inscricoes",
+    "data_prova",
+    "link_oficial",
+    "status",
+    "fontes",
+    "notas",
+    "atualizado_em"
+  ],
+  "title": "Edital de concurso público (metadados)",
+  "type": "object"
+}
